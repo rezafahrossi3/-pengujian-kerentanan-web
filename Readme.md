@@ -1,0 +1,1 @@
+Perbedaan antara versi rentan dan versi aman terletak pada adanya penambahan kode pengamanan yang mencegah pihak lain menyisipkan atau menjalankan skrip yang tidak diinginkan.
